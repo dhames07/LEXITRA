@@ -1,0 +1,326 @@
+{
+  "pack": "LEXITRA Foundations",
+  "version": 1,
+  "puzzles": [
+    {
+      "id": "seed_001",
+      "title": "First Steps",
+      "letters": "PLANET",
+      "difficulty": 1,
+      "words": [
+        "PLANET",
+        "PLANE",
+        "PLANT",
+        "PANEL",
+        "PLATE",
+        "NEAT",
+        "LATE",
+        "PANE"
+      ]
+    },
+    {
+      "id": "seed_002",
+      "title": "A Little Spark",
+      "letters": "STREAM",
+      "difficulty": 1,
+      "words": [
+        "STREAM",
+        "MASTER",
+        "SMART",
+        "TEARS",
+        "RATES",
+        "MEAT",
+        "TEAM",
+        "STAR"
+      ]
+    },
+    {
+      "id": "seed_003",
+      "title": "Wild Colours",
+      "letters": "ORANGE",
+      "difficulty": 1,
+      "words": [
+        "ORANGE",
+        "ORGAN",
+        "RANGE",
+        "ANGER",
+        "GEAR",
+        "NEAR",
+        "EARN",
+        "RAGE"
+      ]
+    },
+    {
+      "id": "seed_004",
+      "title": "Bright Ideas",
+      "letters": "BRIGHT",
+      "difficulty": 2,
+      "words": [
+        "BRIGHT",
+        "RIGHT",
+        "BIRTH",
+        "GIRTH",
+        "GRIT",
+        "RIG",
+        "BIG",
+        "BIT",
+        "HIT",
+        "RIB"
+      ]
+    },
+    {
+      "id": "seed_005",
+      "title": "Castle Keys",
+      "letters": "CASTLE",
+      "difficulty": 2,
+      "words": [
+        "CASTLE",
+        "SCALE",
+        "SLATE",
+        "STEAL",
+        "LEAST",
+        "TALES",
+        "LACE"
+      ]
+    },
+    {
+      "id": "seed_006",
+      "title": "Golden Hour",
+      "letters": "GARDEN",
+      "difficulty": 2,
+      "words": [
+        "GARDEN",
+        "DANGER",
+        "RANGE",
+        "GRADE",
+        "ANGER",
+        "READ",
+        "DEAR"
+      ]
+    },
+    {
+      "id": "seed_007",
+      "title": "Ocean Notes",
+      "letters": "SILENT",
+      "difficulty": 2,
+      "words": [
+        "SILENT",
+        "LISTEN",
+        "ENLIST",
+        "TINSEL",
+        "LINES",
+        "TILES",
+        "NEST"
+      ]
+    },
+    {
+      "id": "seed_008",
+      "title": "Tiny Triumphs",
+      "letters": "POCKET",
+      "difficulty": 2,
+      "words": [
+        "POCKET",
+        "POKE",
+        "POET",
+        "COPE",
+        "COKE",
+        "TOP",
+        "PET"
+      ]
+    },
+    {
+      "id": "seed_009",
+      "title": "Wild Garden",
+      "letters": "FLOWER",
+      "difficulty": 2,
+      "words": [
+        "FLOWER",
+        "LOWER",
+        "FLEW",
+        "WORE",
+        "ROLE",
+        "FLOW",
+        "WOLF",
+        "FOWL",
+        "ORE"
+      ]
+    },
+    {
+      "id": "seed_010",
+      "title": "Afterglow",
+      "letters": "RESCUE",
+      "difficulty": 2,
+      "words": [
+        "RESCUE",
+        "SECURE",
+        "CURES",
+        "USER",
+        "SURE",
+        "CURE",
+        "RUSE"
+      ]
+    },
+    {
+      "id": "seed_011",
+      "title": "The Workshop",
+      "letters": "BRICKS",
+      "difficulty": 3,
+      "words": [
+        "BRICKS",
+        "BRICK",
+        "SICK",
+        "RISK",
+        "RIBS",
+        "CRIB",
+        "SIR"
+      ]
+    },
+    {
+      "id": "seed_012",
+      "title": "Paper Trails",
+      "letters": "MARKET",
+      "difficulty": 3,
+      "words": [
+        "MARKET",
+        "MAKER",
+        "TAMER",
+        "TAKER",
+        "TEAM",
+        "MATE",
+        "RATE"
+      ]
+    },
+    {
+      "id": "seed_013",
+      "title": "Quiet Forest",
+      "letters": "THRONE",
+      "difficulty": 3,
+      "words": [
+        "THRONE",
+        "OTHER",
+        "THORN",
+        "NORTH",
+        "NOTE",
+        "TONE",
+        "HERO"
+      ]
+    },
+    {
+      "id": "seed_014",
+      "title": "Silver Lining",
+      "letters": "DREAMS",
+      "difficulty": 3,
+      "words": [
+        "DREAMS",
+        "DREAM",
+        "READS",
+        "ARMED",
+        "DARES",
+        "SMEAR",
+        "SEAM"
+      ]
+    },
+    {
+      "id": "seed_015",
+      "title": "Midnight Map",
+      "letters": "PLANES",
+      "difficulty": 3,
+      "words": [
+        "PLANES",
+        "PLANE",
+        "PANEL",
+        "PLANS",
+        "LEAPS",
+        "SEAL",
+        "LEAN"
+      ]
+    },
+    {
+      "id": "seed_016",
+      "title": "Curious Minds",
+      "letters": "CREDIT",
+      "difficulty": 3,
+      "words": [
+        "CREDIT",
+        "CRIED",
+        "TRIED",
+        "TIRED",
+        "CITED",
+        "CIDER",
+        "RICE",
+        "RIDE",
+        "TIRE",
+        "EDIT",
+        "DIET"
+      ]
+    },
+    {
+      "id": "seed_017",
+      "title": "Hidden Signal",
+      "letters": "DOLPHIN",
+      "difficulty": 4,
+      "words": [
+        "DOLPHIN",
+        "POND",
+        "HIND",
+        "PIN",
+        "NOD",
+        "POD",
+        "HID",
+        "DIP",
+        "DIN"
+      ]
+    },
+    {
+      "id": "seed_018",
+      "title": "Mountain Air",
+      "letters": "POINTER",
+      "difficulty": 4,
+      "words": [
+        "POINTER",
+        "ORIENT",
+        "POINT",
+        "TONER",
+        "RIOT",
+        "PINE",
+        "PINT",
+        "TIRE",
+        "TRIP",
+        "IRON"
+      ]
+    },
+    {
+      "id": "seed_019",
+      "title": "Bright Horizon",
+      "letters": "CHARGED",
+      "difficulty": 4,
+      "words": [
+        "CHARGED",
+        "CHARGE",
+        "GRACE",
+        "REACH",
+        "HARD",
+        "CARD",
+        "AGED",
+        "RACE",
+        "ARCH",
+        "ACHE"
+      ]
+    },
+    {
+      "id": "seed_020",
+      "title": "Final Frontier",
+      "letters": "TRIANGLE",
+      "difficulty": 4,
+      "words": [
+        "TRIANGLE",
+        "ALTERING",
+        "RELATING",
+        "INTEGRAL",
+        "LINEAR",
+        "ALERT",
+        "TRAIL"
+      ]
+    }
+  ]
+}
